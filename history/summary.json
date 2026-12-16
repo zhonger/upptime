@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 880,
-    "timeDay": 849,
-    "timeWeek": 1463,
-    "timeMonth": 855,
-    "timeYear": 857,
+    "time": 881,
+    "timeDay": 649,
+    "timeWeek": 1457,
+    "timeMonth": 851,
+    "timeYear": 856,
     "dailyMinutesDown": {
       "2026-01-06": 20,
       "2026-07-31": 99
@@ -32,9 +32,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 190,
-    "timeDay": 336,
-    "timeWeek": 194,
-    "timeMonth": 177,
+    "timeDay": 261,
+    "timeWeek": 209,
+    "timeMonth": 174,
     "timeYear": 174,
     "dailyMinutesDown": {
       "2025-12-19": 44,
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 423,
-    "timeDay": 361,
-    "timeWeek": 321,
-    "timeMonth": 416,
-    "timeYear": 410,
+    "time": 422,
+    "timeDay": 331,
+    "timeWeek": 324,
+    "timeMonth": 413,
+    "timeYear": 409,
     "dailyMinutesDown": {
       "2025-12-24": 36
     }
@@ -67,18 +67,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.u.tsukuba.ac.jp.ico",
     "slug": "tsukuba",
     "status": "down",
-    "uptime": "78.27%",
+    "uptime": "78.24%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 1259,
-    "timeDay": 837,
-    "timeWeek": 1044,
-    "timeMonth": 1031,
-    "timeYear": 1172,
+    "time": 1258,
+    "timeDay": 983,
+    "timeWeek": 1049,
+    "timeMonth": 1042,
+    "timeYear": 1171,
     "dailyMinutesDown": {
-      "2026-12-15": 1073,
+      "2026-12-16": 645,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -441,8 +442,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   }
 ]
