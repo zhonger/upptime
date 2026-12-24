@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 887,
-    "timeDay": 781,
-    "timeWeek": 1080,
-    "timeMonth": 927,
-    "timeYear": 865,
+    "time": 886,
+    "timeDay": 789,
+    "timeWeek": 897,
+    "timeMonth": 922,
+    "timeYear": 866,
     "dailyMinutesDown": {
       "2026-01-06": 20,
       "2026-07-31": 99
@@ -31,10 +31,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 189,
-    "timeDay": 210,
-    "timeWeek": 171,
-    "timeMonth": 175,
+    "time": 188,
+    "timeDay": 136,
+    "timeWeek": 158,
+    "timeMonth": 174,
     "timeYear": 175,
     "dailyMinutesDown": {
       "2026-02-03": 56
@@ -52,13 +52,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 423,
-    "timeDay": 595,
-    "timeWeek": 492,
-    "timeMonth": 470,
+    "timeDay": 401,
+    "timeWeek": 484,
+    "timeMonth": 468,
     "timeYear": 411,
-    "dailyMinutesDown": {
-      "2025-12-24": 36
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "筑波大 Tsukuba 节点",
@@ -66,18 +64,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.u.tsukuba.ac.jp.ico",
     "slug": "tsukuba",
     "status": "down",
-    "uptime": "77.98%",
+    "uptime": "77.94%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 1252,
-    "timeDay": 864,
-    "timeWeek": 1039,
-    "timeMonth": 1042,
-    "timeYear": 1161,
+    "time": 1251,
+    "timeDay": 706,
+    "timeWeek": 959,
+    "timeMonth": 1031,
+    "timeYear": 1159,
     "dailyMinutesDown": {
-      "2026-12-23": 260,
+      "2026-12-24": 268,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -440,8 +439,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   }
 ]
